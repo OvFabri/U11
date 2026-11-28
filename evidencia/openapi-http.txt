@@ -1,0 +1,8 @@
+Comprobación manual de U11
+
+Aplicación iniciada en http://localhost:8080 y PostgreSQL local de laboratorio.
+Solicitud: GET /openapi.yaml
+Resultado: HTTP 200
+Contenido: el documento YAML de OpenAPI 3.1.0
+
+La prueba de integración documentoOpenApiSeSirveComoRecursoPublico también comprueba el status 200 en MockMvc.
